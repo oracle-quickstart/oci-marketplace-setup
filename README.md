@@ -15,7 +15,7 @@ After clicking the deploy button above you will be presented with 3 screens usin
 2. Variables - You can leave the defaults or uncheck any resources you do not wish to create.
 3. Review - Click "Create" to automatically create the resources because "Run Apply" is checked.
 
-After about 30 sec this will create the following resources in the root compartment and default domain:
+After about 30 sec this will create the following resources in your tenancy's home region, in the root compartment and default domain:
 
 - A service policy to allow Marketplace to read image and stack artifacts to be published.
 - A user group and policy to grant admin permissions to Marketplace resources.
