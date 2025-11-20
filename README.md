@@ -21,3 +21,5 @@ After about 30 sec this will create the following resources in your tenancy's ho
 - A user group and policy to grant admin permissions to Marketplace resources.
 - A user group and policy to grant admin permissions to Private Offers for publishers/sellers.
 - A user group and policy to grant admin permissions to Private Offers for buyers (used by publishers for testing).
+
+NOTE: no users are created and no users are added to the groups created.
